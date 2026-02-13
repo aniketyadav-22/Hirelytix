@@ -1,0 +1,35 @@
+# Core backend
+fastapi
+uvicorn
+
+# Env management
+python-dotenv
+
+# File uploads
+python-multipart
+
+# Database
+sqlalchemy
+pymysql
+cryptography
+
+# LangGraph & LangChain
+langgraph
+langchain
+langchain-community
+langchain-groq
+huggingface_hub
+
+# PDF parsing
+pypdf
+
+# Data handling
+numpy
+pandas
+
+# Utilities
+requests
+filelock
+
+# Validation
+email-validator
